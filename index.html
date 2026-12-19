@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MANISVIT manicure</title>
+<meta name="claude:search" content="Sito di una onicotecnica a Monticelli di Esperia, in italiano. Hero in stile poster con grande scritta, nastri scorrevoli, ritratto a sticker e unghie 3D lucide che cambiano colore, listino prezzi a schede, sezione igiene e prenotazione con scelta di servizio, colore, giorno e ora. Stile editoriale nero, rosa e crema, con busto cartoon lucido e occhi che seguono il cursore.">
+<link rel="icon" href="avatar.png"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&family=Mrs+Saint+Delafield&family=Oswald:wght@700&family=Marck+Script&display=swap" rel="stylesheet">
+<style>
+/* Plan: black stage with pink, cream and black type like a fashion editorial. Condensed Anton headlines, pink and cream tapes, starburst behind a glossy cartoon bust, tabbed price list, one-page booking widget. */
+:root{--ink:#0e0c0d;--pink:#f291b4;--blush:#f8cddd;--cream:#efe8da;--deep:#c93d72;--nail:#6e1a28;--display:'Anton','Impact',system-ui,sans-serif;--script:'Mrs Saint Delafield','Snell Roundhand',cursive;--body:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:#fff;font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-transform:uppercase;text-wrap:balance;line-height:.98;letter-spacing:.005em}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.btn{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:100px;padding:16px 28px;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-rose{background:var(--pink);color:var(--ink);box-shadow:0 10px 30px -10px rgba(242,145,180,.65)}
+.btn-rose:hover{transform:translateY(-3px);background:#f7a6c3;box-shadow:0 16px 36px -10px rgba(242,145,180,.8)}
+.btn-line{background:transparent;border:1.5px solid rgba(255,255,255,.4)}
+.btn-line:hover{background:rgba(255,255,255,.1);transform:translateY(-3px)}
+.btn[aria-disabled="true"]{opacity:.4;pointer-events:none;box-shadow:none}
+.eyebrow{display:inline-block;border-radius:100px;padding:6px 14px;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;background:var(--pink);color:var(--ink);padding:6px 12px;border-radius:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.pre{opacity:0;transform:translateY(34px)}
+.reveal{transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+
+.dock{z-index:6!important;position:absolute;left:50%;bottom:46px;transform:translateX(-50%);z-index:5;width:min(1120px,95%);display:flex;align-items:center;justify-content:space-between;gap:12px}
+
+.sw{display:flex;gap:9px;align-items:center;padding:11px 18px;border-radius:100px;background:linear-gradient(180deg,rgba(52,36,44,.78),rgba(14,12,13,.86));border:1px solid rgba(255,255,255,.13);box-shadow:0 12px 32px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(16px)}
+.sw button{flex:none;width:28px;height:28px;border-radius:50%;border:0;padding:0;cursor:pointer;position:relative;background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.9) 0 6%,rgba(255,255,255,.25) 14%,transparent 30%),radial-gradient(circle at 50% 125%,rgba(0,0,0,.45),transparent 62%),var(--c);box-shadow:inset 0 -3px 5px rgba(0,0,0,.32),inset 0 0 0 1px rgba(255,255,255,.16),0 4px 9px rgba(0,0,0,.5);transition:transform .18s cubic-bezier(.3,1.6,.5,1),box-shadow .18s}
+.sw#swC button{background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.85) 0 5%,transparent 24%),linear-gradient(118deg,transparent 30%,color-mix(in srgb,var(--c) 25%,#fff) 47%,transparent 62%),radial-gradient(circle at 50% 125%,rgba(0,0,0,.5),transparent 62%),color-mix(in srgb,var(--c) 70%,#000)}
+.sw button:hover{transform:translateY(-3px) scale(1.12)}
+.sw button[aria-pressed=true]{transform:translateY(-2px) scale(1.1);box-shadow:inset 0 -3px 5px rgba(0,0,0,.3),0 0 0 2px #0e0c0d,0 0 0 4px #fff,0 6px 14px rgba(242,145,180,.55)}
+.ig{display:inline-flex;align-items:center;background:#fff;color:#0e0c0d;text-decoration:none;font-weight:400;font-size:16px;letter-spacing:0;padding:14px 32px;border-radius:100px;white-space:nowrap;box-shadow:0 12px 30px rgba(242,145,180,.3);transition:transform .2s cubic-bezier(.3,1.6,.5,1),box-shadow .2s}
+.ig:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(242,145,180,.55)}
+@media(max-width:900px){.sw{display:grid;grid-template-columns:repeat(5,22px);gap:7px;padding:10px 11px;border-radius:20px}.sw button{width:22px;height:22px}.dock{flex-wrap:wrap;justify-content:center;gap:12px;bottom:10px;width:min(344px,96%)}.ig{order:3;font-size:15px;padding:12px 28px}}
+@media(max-width:400px){.sw{grid-template-columns:repeat(5,20px);gap:6px;padding:9px 10px}.sw button{width:20px;height:20px}.dock{gap:8px}}
+
+.gal{background:var(--ink);color:var(--cream);padding:clamp(70px,9vw,130px) 0;overflow:hidden}
+.gh{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin:34px 0 22px}
+.av{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#f291b4,#c93d72);display:grid;place-items:center;font-family:var(--display);font-size:22px;color:#fff;box-shadow:0 0 0 3px var(--ink),0 0 0 5px #f291b4}
+.gh b{font-weight:600;font-size:18px;display:block}.gh small{font-weight:400;font-size:13px;opacity:.65}
+.gh .btn{margin-left:auto;padding:12px 26px;font-weight:400;font-size:14px;letter-spacing:0;text-transform:none}
+.gt{display:inline-flex;gap:4px;padding:5px;border-radius:100px;background:rgba(255,255,255,.08);margin-bottom:26px}
+.gt button{border:0;background:none;color:var(--cream);font:400 14px Manrope,sans-serif;padding:10px 22px;border-radius:100px;cursor:pointer;display:inline-flex;gap:8px;align-items:center;opacity:.7;transition:.25s}
+.gt button[aria-selected=true]{background:var(--pink);color:var(--ink);opacity:1}
+.gg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gi{position:relative;border:0;padding:0;cursor:pointer;border-radius:22px;overflow:hidden;background:#222;aspect-ratio:4/5;display:block;text-align:left;color:#fff;transition:transform .4s cubic-bezier(.3,1.4,.5,1)}
+.gg.reels .gi{aspect-ratio:9/16}
+.gi:hover{transform:translateY(-6px) rotate(-.6deg)}
+.gi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.gi:hover img{transform:scale(1.06)}
+.gg.reels .gi img{animation:kb 9s ease-in-out infinite alternate}
+.gg.reels .gi:nth-child(2n) img{animation-duration:11s;animation-direction:alternate-reverse}
+@keyframes kb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.16) translate(-3%,-3%)}}
+.gi::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),transparent 28%,transparent 55%,rgba(0,0,0,.7))}
+.gi .cap{position:absolute;left:16px;right:16px;bottom:14px;z-index:2;font:400 12.5px/1.4 Manrope,sans-serif}
+.gi .tp{position:absolute;top:12px;right:12px;z-index:2;width:30px;height:30px;border-radius:50%;background:rgba(14,12,13,.5);backdrop-filter:blur(8px);display:grid;place-items:center}
+.gg.reels .gi .bar{position:absolute;left:16px;right:16px;bottom:8px;height:2px;border-radius:2px;background:rgba(255,255,255,.3);z-index:2;overflow:hidden}
+.gg.reels .gi .bar i{display:block;height:100%;background:#fff;animation:pr 6s linear infinite}
+@keyframes pr{from{width:0}to{width:100%}}
+.phm{position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,var(--a),var(--b))}.phm i{position:absolute;left:50%;top:46%;width:34%;height:46%;translate:-50% -50%;border-radius:50% 50% 46% 46%/62% 62% 38% 38%;background:linear-gradient(115deg,rgba(255,255,255,.08) 20%,rgba(255,255,255,.55) 45%,rgba(255,255,255,.08) 62%),rgba(0,0,0,.28);box-shadow:inset 0 0 0 2px rgba(255,255,255,.25),0 20px 40px rgba(0,0,0,.35)}.lbx .m .phm{position:relative;width:100%;aspect-ratio:4/5}
+.gnote{font:400 12.5px Manrope,sans-serif;opacity:.6;margin-top:22px}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,6,7,.86);backdrop-filter:blur(10px);display:none;place-items:center;padding:20px}
+.lb.on{display:grid}
+.lbx{position:relative;max-width:min(920px,100%);max-height:92vh;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);background:#161213;border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+.lbx .m{background:#000;display:grid;place-items:center;min-height:300px}.lbx .m img{width:100%;height:100%;max-height:92vh;object-fit:cover}.lbx iframe{width:100%;height:80vh;border:0;background:#fff}
+.lbx .t{padding:28px;display:flex;flex-direction:column;gap:14px;font:400 14px/1.6 Manrope,sans-serif}
+.lbx .t b{font-weight:600}
+.lbx .t .btn{align-self:flex-start;font-weight:400;font-size:14px;text-transform:none;letter-spacing:0;padding:12px 26px;margin-top:auto}
+.lbc{position:absolute;top:12px;right:12px;z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#0e0c0d;font-size:20px;cursor:pointer}
+@media(max-width:860px){.gg{grid-template-columns:repeat(2,1fr);gap:10px}.lbx{grid-template-columns:1fr;overflow:auto}.gh .btn{margin-left:0}}
+
+.av{object-fit:cover;background:#000;font-size:0}
+.gg{display:flex!important;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#f291b4 transparent}
+.gc{flex:none;width:min(340px,80vw);scroll-snap-align:start;display:flex;flex-direction:column;gap:10px}
+.gc iframe{width:100%;height:560px;border:0;border-radius:22px;background:#fff;display:block}
+.gg.reel .gc iframe{height:640px}
+.gc a{align-self:center;color:var(--cream);font:400 13px Manrope,sans-serif;opacity:.7;text-decoration:none}
+.gc a:hover{opacity:1;color:var(--pink)}
+
+.rd{font-weight:400;font-size:14px;line-height:1.5;opacity:.65;margin-top:6px;max-width:470px}
+.lenw{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:center;padding:10px 0}
+.fgb{height:340px;display:flex;align-items:flex-end;justify-content:center}.fg{height:100%;width:auto;overflow:visible}
+.fgb.sm{height:150px;margin-top:14px;justify-content:flex-start}
+.lenr .opts{display:flex;flex-wrap:wrap;gap:10px}
+.lent{margin-top:24px;display:flex;flex-direction:column;gap:6px}.lent b{font-family:var(--display);font-size:36px;font-weight:400}.lent span{font-weight:400;font-size:16px}.lent em{font-style:normal;font-weight:400;font-size:13px;opacity:.6}
+.step{display:flex;align-items:center;gap:12px;margin-top:14px;font-weight:400;font-size:15px}
+.step button{width:36px;height:36px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);background:none;color:inherit;font-size:20px;cursor:pointer}
+.step b{min-width:22px;text-align:center;font-size:18px}.step span{opacity:.6;font-size:13px}
+@media(max-width:700px){.lenw{grid-template-columns:1fr;gap:20px}.fgb{height:260px}}
+</style>
+
+<style>
+header.top{position:fixed;inset:0 0 auto 0;z-index:20;transition:background .3s,backdrop-filter .3s}
+header.top.solid{background:rgba(14,12,13,.82);backdrop-filter:blur(14px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-family:var(--display);font-size:28px;letter-spacing:.06em;text-decoration:none;color:var(--pink)}
+.nav ul{display:flex;gap:34px;list-style:none;padding:0}
+.nav ul a{text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;opacity:.8;transition:opacity .2s,color .2s}
+.nav ul a:hover{opacity:1;color:var(--pink)}
+.nav .btn{padding:11px 20px;font-size:12px}
+@media(max-width:860px){.nav ul{display:none}}
+.hero{position:relative;overflow:hidden;padding-top:76px;background:radial-gradient(48% 55% at 50% 62%,rgba(242,145,180,.22),transparent 72%),var(--ink)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:7;opacity:.16;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.poster{position:relative;height:clamp(600px,60vw,900px);--bw:clamp(300px,46vw,660px)}
+.hand{position:absolute;z-index:3;width:calc(var(--bw)*.74);bottom:calc(var(--bw)*.10);pointer-events:none}
+.hand canvas{display:block;width:100%;height:auto;}
+.hand.hl{left:calc(50% - var(--bw)*.52);transform-origin:29% 100%;rotate:-24deg;animation:sw1 6s ease-in-out infinite}
+.hand.hr{left:calc(50% - var(--bw)*.20);transform-origin:67% 100%;rotate:24deg;animation:sw2 6.6s ease-in-out infinite}
+@keyframes sw1{50%{rotate:-19deg;translate:0 -8px}}
+@keyframes sw2{50%{rotate:19deg;translate:0 -10px}}
+.wordmark{position:absolute;left:0;right:0;top:clamp(0px,.6vw,10px);text-align:center;font-family:var(--display);font-size:26vw;line-height:1;letter-spacing:.005em;color:var(--pink);white-space:nowrap;z-index:0}
+.wordmark span{display:inline-block}
+.wordmark .br{display:none}
+@media(min-width:901px){.hand{bottom:calc(var(--bw)*.19)}.hand.hl{left:calc(50% - var(--bw)*.56);rotate:-31deg}.hand.hr{left:calc(50% - var(--bw)*.16);rotate:31deg}}
+@media(max-width:900px){.hand{width:calc(var(--bw)*.6);bottom:calc(var(--bw)*.095)}.hand.hl{left:calc(50% - var(--bw)*.56);rotate:-27deg}.hand.hr{left:calc(50% - var(--bw)*.08);rotate:27deg}}
+.burst{position:absolute;left:50%;top:41%;width:clamp(300px,50vw,720px);aspect-ratio:1;translate:-50% -50%;z-index:1;fill:var(--cream);animation:spin 40s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+.mom{position:absolute;left:50%;bottom:0;width:clamp(300px,46vw,660px);height:auto;transform:translateX(-50%);z-index:3;}
+@keyframes bob{50%{translate:0 -10px}}
+.tape{position:absolute;left:-5%;right:-5%;z-index:2;overflow:hidden;padding:11px 0;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:clamp(11px,1.3vw,17px);white-space:nowrap;color:var(--ink)}
+.t1{top:58%;background:var(--pink);transform:rotate(-5deg)}
+.t3{top:calc(var(--bb,92%) - 22px);z-index:5;background:var(--deep);color:var(--cream);transform:rotate(-2deg)}
+.t3 .tt{animation-duration:34s}
+.t2{top:66%;background:var(--cream);transform:rotate(4deg)}
+.tt{display:flex;gap:28px;width:max-content;animation:slide 32s linear infinite}
+.t2 .tt{animation-direction:reverse}
+.tt i{font-style:normal}
+@keyframes slide{to{transform:translateX(-50%)}}
+#nails{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:4;pointer-events:none}
+.intro{position:relative;z-index:6;display:grid;grid-template-columns:1.15fr 1fr;gap:40px 60px;align-items:end;padding-top:56px;padding-bottom:90px}
+.intro h1{font-size:clamp(46px,6vw,92px)}
+.intro h1 em{font-family:var(--script);font-style:normal;text-transform:none;font-weight:400;color:var(--pink);font-size:1.6em;line-height:.8;letter-spacing:0;display:block;margin:.02em 0 .04em;transform:rotate(-3deg);transform-origin:left center}
+.intro .lead{font-size:19px;color:rgba(255,255,255,.75);margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.facts span{padding:8px 16px;border:1px solid rgba(242,145,180,.5);border-radius:100px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blush)}
+@media(max-width:900px){.intro{grid-template-columns:1fr;padding-bottom:70px}}
+.mq{background:var(--pink);color:var(--ink);overflow:hidden;padding:18px 0;font-family:var(--display);font-size:clamp(46px,8vw,118px);line-height:1;white-space:nowrap;text-transform:uppercase}
+.mq .tt{gap:34px;animation-duration:38s;align-items:center}
+</style>
+
+<style>
+section.light{background:var(--cream);color:var(--ink);padding:130px 0}
+section.pinkbg{background:var(--pink);color:var(--ink);padding:130px 0}
+section.pinkbg .eyebrow{background:var(--ink);color:var(--pink)}
+section.dark{background:var(--ink);padding:130px 0}
+h2{font-size:clamp(46px,6.4vw,100px)}
+.about{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.collage{position:relative;height:560px}
+.collage div{position:absolute;border-radius:200px 200px 6px 6px;overflow:hidden;display:grid;place-items:end start;padding:22px;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:rgba(14,12,13,.6)}
+.c1{inset:0 18% 12% 0;background:linear-gradient(160deg,var(--blush),var(--pink));transform:rotate(-3deg);transition:transform .6s}
+.c2{place-items:center!important;text-align:center;inset:44% 0 0 52%;background:var(--ink);color:var(--pink)!important;border-radius:6px 6px 200px 200px!important;transform:rotate(4deg);transition:transform .6s}
+.c1 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.collage:hover .c1{transform:rotate(-6deg) translateY(-8px)}
+.collage:hover .c2{transform:rotate(7deg) translateY(8px)}
+.about p{font-size:19px;max-width:520px;margin-top:22px;color:rgba(14,12,13,.8)}
+.about h2{margin-top:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chips span{background:var(--ink);color:var(--pink);padding:10px 18px;border-radius:100px;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:900px){.about{grid-template-columns:1fr;gap:40px}.collage{height:420px}}
+.ph{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:24px;margin-bottom:44px}
+.ph p{max-width:380px;color:rgba(255,255,255,.62);font-size:16px}
+.tabs{display:inline-flex;padding:6px;border-radius:100px;background:rgba(255,255,255,.08);margin-bottom:30px;position:relative}
+.tabs button{position:relative;z-index:1;border:0;background:none;padding:12px 30px;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;border-radius:3px;transition:color .3s;color:rgba(255,255,255,.7)}
+.tabs button[aria-selected="true"]{color:var(--ink)}
+.tabs .pill{position:absolute;top:6px;bottom:6px;left:6px;background:var(--pink);border-radius:100px;transition:transform .4s cubic-bezier(.3,.8,.2,1),width .4s}
+.plist{display:grid;grid-template-columns:1fr 1fr;gap:0 70px}
+.row{display:flex;align-items:baseline;gap:14px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.14);animation:rowin .6s both;transition:padding .3s}
+.row:hover{padding-left:14px}
+.row b{font-weight:700;font-size:19px}
+.row small{display:block;font-size:14px;color:rgba(255,255,255,.5)}
+.row .dots{flex:1;border-bottom:2px dotted rgba(255,255,255,.22);transform:translateY(-6px)}
+.row .pr{white-space:nowrap;font-family:var(--display);font-size:32px;color:var(--pink)}
+@keyframes rowin{from{opacity:0;transform:translateY(16px)}}
+.note{margin-top:26px;color:rgba(255,255,255,.5);font-size:15px}
+@media(max-width:800px){.plist{grid-template-columns:1fr}}
+.hy{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.hy article{background:var(--cream);border-radius:6px;padding:34px;transition:transform .35s,box-shadow .35s}
+.hy article:hover{transform:translateY(-8px) rotate(-.8deg);box-shadow:0 26px 50px -24px rgba(14,12,13,.6)}
+.hy svg{width:54px;height:54px;margin-bottom:22px}
+.hy h3{font-size:30px;margin-bottom:10px}
+.hy p{color:rgba(14,12,13,.75);font-size:16px}
+.intro-p{max-width:600px;font-size:19px;margin-top:20px;color:rgba(14,12,13,.8)}
+@media(max-width:900px){.hy{grid-template-columns:1fr}}
+</style>
+
+<style>
+.book{background:radial-gradient(50% 40% at 85% 8%,rgba(242,145,180,.22),transparent 70%),#171214;padding:130px 0}
+.bk{display:grid;grid-template-columns:1.5fr 1fr;gap:34px;margin-top:50px;align-items:start}
+.bk>*{min-width:0}
+.panel{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:36px}
+.blk+.blk{margin-top:34px}
+.blk h3{font-family:var(--body);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);margin-bottom:14px;font-weight:800}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{border:1.5px solid rgba(255,255,255,.22);background:none;padding:12px 20px;border-radius:100px;font-weight:700;font-size:15px;transition:all .25s}
+.opt:hover{border-color:var(--pink)}
+.opt[aria-pressed="true"]{background:var(--pink);color:var(--ink);border-color:var(--pink)}
+.opt:disabled{opacity:.3;text-decoration:line-through;pointer-events:none}
+.opt small{opacity:.65;font-weight:600;margin-left:6px}
+.cols{display:flex;flex-wrap:wrap;gap:16px}
+.cols button{display:grid;justify-items:center;gap:8px;background:none;border:0;width:74px;font-size:12px;font-weight:700;color:rgba(255,255,255,.65)}
+.cols i{width:50px;height:50px;border-radius:50%;background:var(--c);border:3px solid transparent;box-shadow:inset 0 4px 8px rgba(255,255,255,.4),inset 0 -5px 8px rgba(0,0,0,.28);transition:transform .25s,border-color .25s}
+.cols button:hover i{transform:scale(1.12)}
+.cols button[aria-pressed="true"]{color:#fff}
+.cols button[aria-pressed="true"] i{border-color:var(--pink);transform:scale(1.14)}
+.days{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px}
+.day{flex:none;width:72px;padding:12px 0;border-radius:36px;border:1.5px solid rgba(255,255,255,.22);background:none;display:grid;justify-items:center;transition:all .25s}
+.day small{font-size:12px;opacity:.65;text-transform:uppercase;letter-spacing:.08em}
+.day b{font-family:var(--display);font-weight:400;font-size:28px;line-height:1.1}
+.day[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:var(--ink)}
+.fld{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.fld input{width:100%;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.2);border-radius:6px;padding:15px 18px;color:#fff;font:inherit;font-size:16px}
+.fld input::placeholder{color:rgba(255,255,255,.42)}
+.fld input:focus{border-color:var(--pink);outline:none}
+.fld input.full{grid-column:1/-1}
+.sum{position:sticky;top:96px;background:var(--cream);color:var(--ink);border-radius:8px;padding:34px;overflow:hidden}
+.sum .nailv{display:block;margin:0 auto 10px;width:96px;height:150px;filter:drop-shadow(0 18px 18px rgba(14,12,13,.3));transition:transform .5s;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px) rotate(3deg)}}
+.sum h3{font-size:34px;text-align:center;margin-bottom:20px}
+.sum dl{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;font-size:15px}
+.sum dt{color:rgba(14,12,13,.55);font-weight:700}
+.sum dd{font-weight:800;text-align:right}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0;padding-top:18px;border-top:1.5px dashed rgba(14,12,13,.3)}
+.tot b{font-family:var(--display);font-weight:400;font-size:48px}
+.sum .btn{width:100%;justify-content:center}
+.sum p{font-size:13px;color:rgba(14,12,13,.6);margin-top:12px;text-align:center}
+.demo{font-size:12px;color:rgba(255,255,255,.45);margin-top:14px}
+@media(max-width:960px){.bk{grid-template-columns:1fr}.sum{position:static}.panel{padding:24px}}
+footer{background:var(--pink);color:var(--ink);padding:90px 0 40px}
+footer h2{font-size:clamp(46px,7vw,110px);max-width:900px}
+.fg{display:flex;flex-wrap:wrap;gap:60px;margin-top:56px}
+.fg h4{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.fg p{font-weight:700;font-size:18px}
+.big{font-family:var(--display);font-size:26vw;letter-spacing:.005em;line-height:1;margin-top:60px;text-align:center;overflow:hidden;white-space:nowrap;color:var(--ink)}
+.big span{display:inline-block}
+.copy{margin-top:26px;font-size:14px;font-weight:700;opacity:.7}
+@media(max-width:520px){.tabs button{padding:12px 17px;font-size:12px;letter-spacing:.06em}}
+@media(max-width:900px){
+.dock{left:50%;right:auto;top:auto;bottom:16px;width:min(600px,96%);transform:translateX(-50%);display:flex;flex-wrap:nowrap;align-items:flex-end;justify-content:space-between;gap:8px;pointer-events:none}
+.dock>*{pointer-events:auto}
+.sw{position:static;display:grid;grid-template-columns:repeat(5,22px);gap:7px;padding:10px 11px;border-radius:20px}
+.sw button{width:22px;height:22px}
+.ig{position:static;order:0;margin:0 0 6px;width:auto;font-size:15px;padding:12px 26px}
+}
+@media(max-width:480px){
+.dock{width:calc(100% - 14px);bottom:14px}
+.sw{grid-template-columns:repeat(2,18px);gap:5px;padding:9px 8px;border-radius:22px}
+.sw button{width:18px;height:18px}
+.ig{padding:12px 20px;font-size:14px;margin-bottom:4px}
+}
+@media(max-width:700px){.wordmark{top:-4.5vw}}
+
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 70px;margin-bottom:56px}
+.pt{font-family:var(--display);font-weight:400;font-size:34px;letter-spacing:.01em;margin-bottom:6px}
+.pt.it{margin:70px 0 26px}
+.row{animation:none}
+.promo{margin-top:26px;display:flex;align-items:center;gap:20px;justify-content:space-between;padding:22px 26px;border-radius:26px;background:rgba(242,145,180,.12);border:1px solid rgba(242,145,180,.3)}
+.promo b{font-size:18px}.promo .pr{font-family:var(--display);font-size:34px;color:var(--pink);white-space:nowrap}
+.n3w{display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);gap:64px;align-items:center;margin:20px 0 70px}
+.n3{position:relative;aspect-ratio:840/1100;border-radius:36px;overflow:hidden;touch-action:pan-y;cursor:grab}
+.n3.stage{background:radial-gradient(70% 60% at 50% 40%,#4a2a38,#161013 72%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09)}
+.n3c{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rd2{font-size:16px;opacity:.65;max-width:460px;margin:6px 0 24px}
+.lbl{margin-top:20px}.lbl>span{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);margin-bottom:10px}
+.shs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.shb{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 6px 10px;border-radius:20px;border:1.5px solid rgba(255,255,255,.22);background:none;color:inherit;font-weight:700;font-size:13px;cursor:pointer;transition:all .25s}
+.shb:hover{border-color:rgba(255,255,255,.5)}
+.shb[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:var(--ink)}
+.lns{display:flex;flex-wrap:wrap;gap:10px}
+.sws{display:flex;flex-wrap:wrap;gap:10px}
+.sws button{width:30px;height:30px;border-radius:50%;border:0;padding:0;cursor:pointer;background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.7) 0 8%,transparent 30%),var(--c);box-shadow:inset 0 -3px 5px rgba(0,0,0,.3);transition:transform .2s}
+.sws button[aria-pressed="true"]{box-shadow:0 0 0 2px #0e0c0d,0 0 0 4px #fff}
+.lent{margin-top:22px;display:flex;flex-direction:column;gap:6px}
+.infog{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.infog>div{padding:26px;border-radius:26px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+.infog b{display:block;font-size:18px;margin-bottom:8px}.infog p{font-size:15px;line-height:1.55;opacity:.68}
+.sum .n3{width:min(270px,100%);margin:0 auto 16px;border-radius:30px;cursor:grab}
+.sum .n3.stage{background:radial-gradient(70% 60% at 50% 40%,#fbeee6,#e2d1c0 78%);box-shadow:inset 0 0 0 1px rgba(14,12,13,.07)}
+#bShape .shb{border-color:rgba(255,255,255,.22)}
+.panel .shs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.collage{height:auto}
+.collage .c1{position:relative;inset:auto;transform:none;aspect-ratio:4/5;border-radius:34px;display:block;padding:0;background:var(--blush);box-shadow:0 34px 70px rgba(14,12,13,.2)}
+.collage:hover .c1{transform:none}
+@media(max-width:900px){.pgrid{grid-template-columns:minmax(0,1fr);gap:10px;margin-bottom:40px}.n3w{grid-template-columns:minmax(0,1fr);gap:30px}.infog{grid-template-columns:1fr 1fr}.collage{height:auto}.collage .c1{aspect-ratio:1/1}}
+@media(max-width:560px){.row .pr{font-size:24px}.promo .pr{font-size:28px}.infog{grid-template-columns:1fr}.shs{gap:8px}.pt{font-size:30px}}
+
+@media(max-width:900px){.dock{bottom:46px}}
+@media(max-width:480px){.dock{bottom:42px}}
+@media(max-width:900px){.wordmark{color:#fff}.hfade{position:absolute;left:0;right:0;bottom:0;height:34%;z-index:3;pointer-events:none;background:linear-gradient(0deg,rgba(14,12,13,.78) 0%,rgba(14,12,13,.5) 40%,rgba(14,12,13,0) 100%)}}
+.hfade{display:none}
+@media(max-width:900px){.hfade{display:block}}
+@media(max-width:700px){.hand{-webkit-mask-image:linear-gradient(0deg,transparent 0,rgba(0,0,0,.55) 12%,#000 30%);mask-image:linear-gradient(0deg,transparent 0,rgba(0,0,0,.55) 12%,#000 30%)}}
+.shb span{text-align:center;line-height:1.15;min-height:2.3em;display:flex;align-items:center}@media(max-width:700px){.shs{grid-template-columns:repeat(3,minmax(0,1fr))}.shb{font-size:12px}}.gc{text-decoration:none;color:inherit}.gi{position:relative;display:block;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:#1b1517}.gi img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.gc:hover .gi img{transform:scale(1.04)}.gi .pl{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:rgba(14,12,13,.55);backdrop-filter:blur(6px)}.gi .pl:after{content:'';position:absolute;left:25px;top:19px;border-left:19px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent}.gl{display:inline-flex;align-self:flex-start;padding:9px 16px;border-radius:999px;background:#fff;color:var(--ink);font-weight:700;font-size:12px;letter-spacing:.04em}.gc .gi::after{display:none}.gc .gi:hover{transform:none}.gc .gi{border-radius:22px}.lang{display:flex;gap:4px;padding:4px;border-radius:999px;border:1px solid rgba(255,255,255,.22);margin-right:12px}.lang button{border:0;background:none;color:inherit;font:700 11px Manrope,sans-serif;letter-spacing:.08em;padding:7px 11px;border-radius:999px;cursor:pointer;opacity:.7}.lang button[aria-pressed=true]{background:var(--pink);color:var(--ink);opacity:1}.nav{gap:12px}@media(max-width:560px){.lang{margin-right:0}.lang button{padding:6px 9px;font-size:10.5px}.nav .btn{padding:10px 14px}}html[lang=uk]{--display:'Oswald','Anton','Impact',system-ui,sans-serif;--script:'Marck Script','Mrs Saint Delafield',cursive}html[lang=uk] :is(h1,h2,h3,.pt,.lent b,.mq,.tt,.row .pr,.promo .pr,.tot b,.day b){font-weight:700;-webkit-text-stroke:.8px currentColor;letter-spacing:.012em}html[lang=uk] .intro h1 em{font-weight:400;-webkit-text-stroke:0}</style>
+</head>
+<body>
+<header class="top" id="top"><div class="wrap nav">
+<a class="logo" href="#">MANISVIT</a>
+<ul><li><a href="#chi-sono">Chi sono</a></li><li><a href="#lavori">Lavori</a></li><li><a href="#listino">Listino</a></li><li><a href="#igiene">Igiene</a></li><li><a href="#contatti">Contatti</a></li></ul>
+<div class="lang" role="group" aria-label="Lingua"><button type="button" data-l="it" aria-pressed="true">IT</button><button type="button" data-l="uk" aria-pressed="false">УКР</button></div><a class="btn btn-rose" href="#prenota">Prenota</a>
+</div></header>
+
+<section class="hero">
+<div class="poster" id="stage">
+<div class="wordmark" id="wm" aria-hidden="true"><span>MANI<i class="br"></i>SVIT</span></div>
+<div class="tape t1" aria-hidden="true"><div class="tt" id="tt1"></div></div>
+<div class="tape t2" aria-hidden="true"><div class="tt" id="tt2"></div></div>
+<div class="hand hl"><canvas data-src="hand-l.png" data-m="hand-l-m.png"></canvas></div><div class="hand hr"><canvas data-src="hand-r.png" data-m="hand-r-m.png"></canvas></div><div class="hfade"></div>
+<img class="mom" src="mom-base.png" alt="Svitlana, onicotecnica" width="1024" height="1024">
+<canvas id="nails" aria-label="Unghie in 3D che cambiano colore"></canvas>
+<div class="tape t3" aria-hidden="true"><div class="tt" id="tt4"></div></div>
+<div class="dock"><div class="sw" id="swS"></div><a class="ig" href="https://www.instagram.com/manisvit" target="_blank" rel="noopener">@manisvit</a><div class="sw" id="swC"></div></div>
+</div>
+<div class="wrap intro">
+<h1>Unghie curate, <em>in studio</em> o a casa tua</h1>
+<div>
+<p class="lead">Sono Svitlana, onicotecnica dal 2003. Ti aspetto a Monticelli di Esperia oppure vengo da te, con strumenti sempre sterilizzati.</p>
+<div class="cta"><a class="btn btn-rose" href="#prenota">Prenota un appuntamento</a><a class="btn btn-line" href="#listino">Vedi il listino</a></div>
+<div class="facts"><span>Dal 2003</span><span>Studio e domicilio</span><span>Strumenti sterilizzati</span></div>
+</div>
+</div>
+</section>
+<div class="mq" aria-hidden="true"><div class="tt" id="tt3"></div></div>
+
+<section class="light" id="chi-sono"><div class="wrap about">
+<div class="collage" data-r><div class="c1"><img src="mom-photo.jpg" alt="Svitlana Kaminska" loading="lazy"></div></div>
+<div data-r>
+<span class="eyebrow">Chi sono</span>
+<h2>Svitlana Kaminska</h2>
+<p>Faccio questo mestiere dal 2003. Ho cominciato in un salone in Ucraina, poi ho lavorato a casa mia con le mie clienti. In Italia ho seguito dei corsi a Cassino e oggi lavoro a Monticelli di Esperia.</p>
+<p>Nel 2026 ho concluso il corso di onicotecnica all'Ad Maiora Academy, con la docente Paola Reali. La mia tesina riguarda la limatura e le forme dell'unghia.</p>
+<p>Ti ricevo nel mio studio oppure arrivo a casa tua. Scrivimi su WhatsApp o prenota qui sotto.</p>
+<div class="chips"><span>Dal 2003</span><span>Corsi a Cassino</span><span>Ad Maiora Academy 2026</span><span>Studio e domicilio</span></div>
+</div></div></section>
+
+<section class="gal" id="lavori"><div class="wrap">
+<div data-r><span class="eyebrow">Lavori</span><h2 style="margin-top:14px">Dal mio Instagram</h2></div>
+<div class="gh"><img class="av" src="avatar.png" alt="Manisvit" width="64" height="64"><div><b>@manisvit</b><small>Svitlana Kaminska, onicotecnica</small></div><a class="btn btn-rose" href="https://www.instagram.com/manisvit" target="_blank" rel="noopener">Segui su Instagram</a></div>
+<div class="gt" role="tablist"><button role="tab" aria-selected="true" data-k="post"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Post</button><button role="tab" aria-selected="false" data-k="reel"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Reel</button></div>
+<div class="gg" id="gg"></div>
+<p class="gnote">Scorri di lato per vedere gli altri.</p>
+</div></section>
+
+<section class="dark" id="listino"><div class="wrap">
+<div class="ph" data-r><div><span class="eyebrow">Listino</span><h2 style="margin-top:14px">Prezzi chiari</h2></div><p>Qualità e velocità non vanno insieme, quindi lavoro con calma. Una manicure con gel richiede 2-2,5 ore. La ricostruzione e i decori complessi richiedono di più.</p></div>
+<div class="pgrid"><div class="pcol" data-r><h3 class="pt">Manicure</h3><div id="rMani"></div></div><div class="pcol" data-r><h3 class="pt">Extra</h3><div id="rExtra"></div>
+<div class="promo"><div><b>Segnalami su Instagram</b><p class="rd">Se tagghi @manisvit in un post o in una storia, ricevi uno sconto sul manicure successivo.</p></div><span class="pr">&minus;2 &euro;</span></div></div></div>
+<div class="n3w" data-r><div class="n3 stage" id="n3a"></div><div class="n3r"><h3 class="pt">Ricostruzione: forma e lunghezza</h3><p class="rd2">Scegli la forma e la lunghezza per vedere come resta sul dito. Il prezzo dipende dalla lunghezza.</p>
+<div class="lbl"><span>Forma</span><div class="shs" id="lShape"></div></div><div class="lbl"><span>Lunghezza</span><div class="lns" id="lLen"></div></div><div class="lent" id="lenTxt"></div><div class="lbl"><span>Colore</span><div class="sws" id="lsw"></div></div></div></div>
+<div class="pgrid"><div class="pcol" data-r><h3 class="pt">A domicilio</h3><div class="row"><div><b>Zona vicina</b><small>Monticelli, Pontecorvo, Esperia</small><p class="rd">Svitlana viene da te con tutto il necessario, senza costi di trasferta.</p></div><span class="dots"></span><span class="pr">gratis</span></div><div class="row"><div><b>Più lontano</b><small>altri comuni</small><p class="rd">La trasferta costa da 10 &euro;. Il prezzo dipende dalla distanza e ti viene comunicato prima di confermare.</p></div><span class="dots"></span><span class="pr">da 10 &euro;</span></div></div></div>
+<h3 class="pt it" data-r>Prima di prenotare</h3>
+<div class="infog" data-r>
+<div><b>Il tempo giusto</b><p>La manicure con gel richiede 2-2,5 ore. La ricostruzione e la nail art complessa richiedono di più. Meglio arrivare senza fretta.</p></div>
+<div><b>Gel già presente</b><p>Se hai già gel o ricostruzione di un altro salone, scrivilo quando prenoti. Va tolto con cura e serve più tempo.</p></div>
+<div><b>Correzione</b><p>La ricostruzione cresce insieme all&#8217;unghia e va rinnovata ogni 3-4 settimane circa. Svitlana ti consiglia il momento giusto.</p></div>
+<div><b>Cosa portare</b><p>Una foto di ispirazione e il colore che ti piace, anche solo uno screenshot. Per la nail art dimmi su quante unghie.</p></div>
+<div><b>Se non puoi venire</b><p>Avvisa il prima possibile su WhatsApp, così il posto resta libero per un&#8217;altra cliente.</p></div>
+<div><b>Lingua</b><p>Svitlana sta ancora imparando l&#8217;italiano. Scrivi con frasi brevi, le foto aiutano molto.</p></div>
+</div>
+</div></section>
+
+<section class="pinkbg" id="igiene"><div class="wrap">
+<div data-r><span class="eyebrow">Igiene</span><h2 style="margin-top:14px">Igiene e sterilizzazione</h2>
+<p class="intro-p">Tutto viene trattato e sterilizzato. Gli strumenti sono puliti dopo ogni cliente, sia nello studio sia a domicilio.</p></div>
+<div class="hy">
+<article data-r><svg viewBox="0 0 48 48" fill="none" stroke="#0e0c0d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4l16 6v12c0 10-7 18-16 22C15 40 8 32 8 22V10z"/><path d="M16 24l6 6 10-12"/></svg><h3>Strumenti sterilizzati</h3><p>Ogni strumento in metallo viene sterilizzato prima di essere usato di nuovo.</p></article>
+<article data-r><svg viewBox="0 0 48 48" fill="none" stroke="#0e0c0d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c6 8 10 13 10 19a10 10 0 01-20 0c0-6 4-11 10-19z"/><path d="M19 27a5 5 0 005 5"/></svg><h3>Tutto disinfettato</h3><p>La postazione e le superfici vengono pulite e disinfettate tra una cliente e l&#8217;altra.</p></article>
+<article data-r><svg viewBox="0 0 48 48" fill="none" stroke="#0e0c0d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24L24 8l18 16"/><path d="M12 21v19h24V21"/><path d="M20 40V28h8v12"/></svg><h3>Anche a casa tua</h3><p>Quando vengo da te lavoro con strumenti trattati e sterilizzati, come in studio.</p></article>
+</div></div></section>
+
+<section class="book" id="prenota"><div class="wrap">
+<div data-r><span class="eyebrow">Prenotazione</span><h2 style="margin-top:14px">Prenota il tuo appuntamento</h2></div>
+<div class="bk">
+<div class="panel">
+<div class="blk"><h3>Servizio</h3><div class="opts" id="bService"></div></div>
+<div class="blk"><h3>Forma</h3><div class="shs" id="bShape"></div></div>
+<div class="blk" id="lenBlk" hidden><h3>Lunghezza</h3><div class="lns" id="bLen"></div></div>
+<div class="blk"><h3>Colore</h3><div class="cols" id="bColor"></div></div>
+<div class="blk"><h3>Extra</h3><div class="opts" id="bEx"></div><div class="step">Nail art <button type="button" id="naM" aria-label="Meno">&minus;</button><b id="naN">0</b><button type="button" id="naP" aria-label="Più">+</button><span>unghie, 1 &euro; l'una</span></div></div>
+<div class="blk"><h3>Giorno</h3><div class="days" id="bDays"></div></div>
+<div class="blk"><h3>Ora</h3><div class="opts" id="bTimes"></div><p class="demo">Anteprima: gli orari liberi qui sono di esempio.</p></div>
+<div class="blk"><h3>Dove</h3><div class="opts" id="bPlace"></div>
+<div class="fld" id="addrRow" hidden><input class="full" id="addr" placeholder="Indirizzo a casa tua" autocomplete="street-address"><p class="demo">A Monticelli, Pontecorvo ed Esperia non ci sono costi di trasferta. Negli altri comuni costa da 10 &euro;: Svitlana ti dice il prezzo esatto prima di confermare.</p></div></div>
+<div class="blk"><h3>I tuoi dati</h3><div class="fld"><input id="nm" placeholder="Nome" autocomplete="given-name"><input id="ph" placeholder="Telefono" autocomplete="tel" inputmode="tel"></div></div>
+</div>
+<aside class="sum"><div class="n3 stage" id="n3b"></div>
+<h3>La tua richiesta</h3>
+<dl><dt>Servizio</dt><dd id="sS" data-nt>da scegliere</dd><dt>Forma</dt><dd id="sF" data-nt>Quadrata</dd><dt>Colore</dt><dd id="sC" data-nt>da scegliere</dd><dt>Quando</dt><dd id="sD" data-nt>da scegliere</dd><dt>Dove</dt><dd id="sP" data-nt>da scegliere</dd></dl>
+<div class="tot"><span>Totale</span><b id="sT" data-nt>0 &euro;</b></div>
+<a class="btn btn-rose" id="send" aria-disabled="true" href="#prenota" target="_blank" rel="noopener">Invia su WhatsApp</a>
+<p>Svitlana conferma l&#8217;appuntamento su WhatsApp. Sta ancora imparando l&#8217;italiano: scrivile con frasi semplici e ti risponderà volentieri.</p></aside>
+</div></div></section>
+
+<footer id="contatti"><div class="wrap">
+<h2>Ti aspetto a Monticelli o a casa tua</h2>
+<div class="fg">
+<div><h4>Dove</h4><p>Monticelli, Esperia (FR)<br>e dintorni, a domicilio</p></div>
+<div><h4>Instagram</h4><p>@manisvit</p></div>
+<div><h4>WhatsApp</h4><p>+39 000 000 0000</p></div>
+<div><h4>Orari</h4><p>Lun-Sab 9:00-19:00</p></div>
+</div>
+<div class="big" id="big" aria-hidden="true"><span>MANISVIT</span></div>
+<p class="copy">&copy; 2026 MANISVIT, Svitlana Kaminska</p>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+let LANG='it';try{LANG=localStorage.getItem('ms_lang')||'it'}catch(e){}
+const UK={
+'Chi sono':'Про мене','Lavori':'Роботи','Listino':'Прайс','Igiene':'Гігієна','Contatti':'Контакти','Prenota':'Записатися',
+'Unghie curate,':'Доглянуті нігті,','in studio':'у студії','o a casa tua':'або в тебе вдома',
+'Sono Svitlana, onicotecnica dal 2003. Ti aspetto a Monticelli di Esperia oppure vengo da te, con strumenti sempre sterilizzati.':'Я Світлана, майстер манікюру з 2003 року. Чекаю на тебе в Монтічеллі-ді-Есперія або приїжджаю до тебе зі стерильними інструментами.',
+'Prenota un appuntamento':'Записатися на прийом','Vedi il listino':'Дивитись прайс','Dal 2003':'З 2003 року','Studio e domicilio':'Студія і виїзд','Strumenti sterilizzati':'Стерильні інструменти',
+'Svitlana Kaminska':'Світлана Камінська','Svitlana, onicotecnica':'Світлана, майстер манікюру','Svitlana Kaminska, onicotecnica':'Світлана Камінська, майстер манікюру',
+'Faccio questo mestiere dal 2003. Ho cominciato in un salone in Ucraina, poi ho lavorato a casa mia con le mie clienti. In Italia ho seguito dei corsi a Cassino e oggi lavoro a Monticelli di Esperia.':'Я працюю в цій професії з 2003 року. Починала в салоні в Україні, потім працювала вдома зі своїми клієнтками. В Італії проходила курси в Кассіно, а сьогодні працюю в Монтічеллі-ді-Есперія.',
+'Nel 2026 ho concluso il corso di onicotecnica all\'Ad Maiora Academy, con la docente Paola Reali. La mia tesina riguarda la limatura e le forme dell\'unghia.':'У 2026 році я закінчила курс майстра манікюру в Ad Maiora Academy, викладачка Паола Реалі. Моя дипломна робота про підпилювання та форми нігтя.',
+'Ti ricevo nel mio studio oppure arrivo a casa tua. Scrivimi su WhatsApp o prenota qui sotto.':'Приймаю у своїй студії або приїжджаю до тебе додому. Напиши мені у WhatsApp або запишись нижче.',
+'Corsi a Cassino':'Курси в Кассіно',
+'Dal mio Instagram':'З мого Instagram','Segui su Instagram':'Підписатися в Instagram','Post':'Пости','Reel':'Reels','Scorri di lato per vedere gli altri.':'Гортай вбік, щоб побачити решту.','Apri su Instagram':'Відкрити в Instagram',
+'Prezzi chiari':'Зрозумілі ціни',
+'Qualità e velocità non vanno insieme, quindi lavoro con calma. Una manicure con gel richiede 2-2,5 ore. La ricostruzione e i decori complessi richiedono di più.':'Якість і швидкість несумісні, тому я працюю не поспішаючи. Манікюр з гелем займає 2–2,5 години. Нарощування і складні декори потребують більше часу.',
+'Manicure':'Манікюр','Extra':'Додатково','Gel':'Гель',
+'Pulizia':'Чистка','senza smalto':'без покриття','su richiesta':'за запитом','Cura delle unghie senza colore: cuticole, forma e levigatura.':'Догляд за нігтями без кольору: кутикула, форма і полірування.',
+'Manicure con gel':'Манікюр з гелем','2-2,5 ore':'2–2,5 години','Pulizia, forma, base, colore in gel e top lucido. Tinta unita, occhio di gatto e altri effetti.':'Чистка, форма, база, гелевий колір і глянцевий топ. Однотонне покриття, котяче око та інші ефекти.',
+'Ricostruzione':'Нарощування','tempo più lungo':'потрібно більше часу','Allungo l’unghia con il gel. Scegli forma e lunghezza qui sotto.':'Подовжую ніготь гелем. Обери форму і довжину нижче.',
+'French':'Френч','La punta dell’unghia disegnata a mano, bianca o colorata.':'Кінчик нігтя, намальований вручну, білий або кольоровий.',
+'Nail art':'Нейл-арт','per unghia':'за ніготь','Un disegno o un decoro dipinto su una singola unghia.':'Малюнок або декор, намальований на одному нігті.',
+'Strass':'Стрази','a manicure':'за манікюр','Piccoli cristalli applicati sulle unghie.':'Маленькі кристали на нігтях.',
+'Segnalami su Instagram':'Познач мене в Instagram','Se tagghi @manisvit in un post o in una storia, ricevi uno sconto sul manicure successivo.':'Якщо позначиш @manisvit у пості або сторіс, отримаєш знижку на наступний манікюр.',
+'Ricostruzione: forma e lunghezza':'Нарощування: форма і довжина','Scegli la forma e la lunghezza per vedere come resta sul dito. Il prezzo dipende dalla lunghezza.':'Обери форму і довжину, щоб побачити, як це виглядатиме на пальці. Ціна залежить від довжини.',
+'Forma':'Форма','Lunghezza':'Довжина','Colore':'Колір','Scegli un colore':'Обери колір',
+'Rotonda':'Кругла','Ovale':'Овальна','Quadrata':'Квадратна','Squoval':'Сквовал','Quadrata arrotondata':'Квадрат закруглений','Mandorla':'Мигдаль','Mandorla russa':'Російський мигдаль','Ballerina':'Балерина','Stiletto':'Стилет','Punta di freccia':'Наконечник','Picco':'Пік','Edge':'Едж','Svasata':'Розширена','Pipe':'Пайп',
+'S: il bordo libero arriva appena oltre la punta del dito. Comoda tutti i giorni.':'S: вільний край ледь виходить за кінчик пальця. Зручно щодня.',
+'M: un equilibrio tra eleganza e praticità.':'M: баланс між елегантністю і практичністю.',
+'L: più scenica, richiede un po’ di abitudine.':'L: ефектніша, потрібно трохи звикнути.',
+'XL: lunga, la forma si vede bene.':'XL: довга, форма добре видна.',
+'XXL: molto lunga, serve attenzione ogni giorno.':'XXL: дуже довга, потрібна увага щодня.',
+'XXXL: la massima lunghezza, effetto scenografico.':'XXXL: максимальна довжина, ефектний вигляд.',
+'Prezzo su richiesta, in base alla lunghezza.':'Ціна за запитом, залежно від довжини.',
+'Bordeaux':'Бордо','Rosso vino':'Червоне вино','Beige':'Бежевий','Nude':'Нюд','Cappuccino':'Капучино','Nero':'Чорний','Crema':'Кремовий','Prugna':'Слива','Rosa antico':'Пильна троянда','Champagne':'Шампань',
+'Rosso rubino':'Рубіновий','Rosa':'Рожевий','Viola':'Фіолетовий','Blu notte':'Нічний синій','Smeraldo':'Смарагдовий','Oro':'Золотий','Bronzo':'Бронзовий','Argento':'Срібний',
+'Occhio di gatto':'Котяче око','Colori su misura':'Кольори на замовлення','Monticelli di Esperia':'Монтічеллі-ді-Есперія',
+'A domicilio':'Виїзд додому','Servizio a domicilio':'Виїзд додому','trasferta':'дорога',
+'Svitlana viene da te con tutto il necessario. 10 € coprono il viaggio fino a una distanza breve. Se abiti più lontano, il costo della strada si calcola in base ai chilometri e ti viene comunicato prima di confermare.':'Світлана приїжджає до тебе з усім необхідним. 10 € покривають дорогу на невелику відстань. Якщо ти живеш далі, вартість дороги рахується за кілометрами, і її повідомлять до підтвердження.',
+'da 10 €':'від 10 €',
+'Prima di prenotare':'Перед записом','Il tempo giusto':'Потрібен час',
+'La manicure con gel richiede 2-2,5 ore. La ricostruzione e la nail art complessa richiedono di più. Meglio arrivare senza fretta.':'Манікюр з гелем займає 2–2,5 години. Нарощування і складний нейл-арт потребують більше. Краще приходити без поспіху.',
+'Gel già presente':'Якщо вже є гель','Se hai già gel o ricostruzione di un altro salone, scrivilo quando prenoti. Va tolto con cura e serve più tempo.':'Якщо в тебе вже є гель або нарощування з іншого салону, напиши про це під час запису. Його треба акуратно зняти, і це займає більше часу.',
+'Correzione':'Корекція','La ricostruzione cresce insieme all’unghia e va rinnovata ogni 3-4 settimane circa. Svitlana ti consiglia il momento giusto.':'Нарощування відростає разом з нігтем, і його треба оновлювати приблизно кожні 3–4 тижні. Світлана підкаже, коли саме.',
+'Cosa portare':'Що взяти з собою','Una foto di ispirazione e il colore che ti piace, anche solo uno screenshot. Per la nail art dimmi su quante unghie.':'Фото для натхнення і колір, який тобі подобається, можна просто скріншот. Для нейл-арту скажи, на скількох нігтях.',
+'Se non puoi venire':'Якщо не можеш прийти','Avvisa il prima possibile su WhatsApp, così il posto resta libero per un’altra cliente.':'Попередь якомога раніше у WhatsApp, щоб місце могла зайняти інша клієнтка.',
+'Lingua':'Мова','Svitlana sta ancora imparando l’italiano. Scrivi con frasi brevi, le foto aiutano molto.':'Світлана розмовляє українською. Пиши як тобі зручно, а фото дуже допомагають.',
+'Igiene e sterilizzazione':'Гігієна і стерилізація','Tutto viene trattato e sterilizzato. Gli strumenti sono puliti dopo ogni cliente, sia nello studio sia a domicilio.':'Усе обробляється і стерилізується. Інструменти чистяться після кожної клієнтки, і в студії, і на виїзді.',
+'Ogni strumento in metallo viene sterilizzato prima di essere usato di nuovo.':'Кожен металевий інструмент стерилізується перед повторним використанням.',
+'Tutto disinfettato':'Усе дезінфіковано','La postazione e le superfici vengono pulite e disinfettate tra una cliente e l’altra.':'Робоче місце і поверхні чистяться і дезінфікуються між клієнтками.',
+'Anche a casa tua':'І в тебе вдома','Quando vengo da te lavoro con strumenti trattati e sterilizzati, come in studio.':'Коли я приїжджаю до тебе, працюю обробленими і стерилізованими інструментами, як у студії.',
+'Prenotazione':'Запис','Prenota il tuo appuntamento':'Запишись на прийом','Servizio':'Послуга',
+'unghie, 1 € l\'una':'нігтів, 1 € за кожен','Giorno':'День','Ora':'Час','Anteprima: gli orari liberi qui sono di esempio.':'Попередній перегляд: вільні години тут для прикладу.',
+'Dove':'Де','Il viaggio costa 10 € per una distanza breve. Se abiti più lontano, Svitlana ti dice il prezzo esatto prima di confermare.':'Дорога коштує 10 € на невелику відстань. Якщо ти живеш далі, Світлана назве точну ціну перед підтвердженням.',
+'I tuoi dati':'Твої дані','La tua richiesta':'Твій запис','da scegliere':'обрати','Quando':'Коли','Totale':'Разом','Invia su WhatsApp':'Надіслати у WhatsApp',
+'Svitlana conferma l’appuntamento su WhatsApp. Sta ancora imparando l’italiano: scrivile con frasi semplici e ti risponderà volentieri.':'Світлана підтверджує запис у WhatsApp. Можна писати українською.',
+'Nello studio a Monticelli':'У студії в Монтічеллі','A domicilio: Monticelli, Pontecorvo, Esperia (gratis)':'Виїзд додому: Монтічеллі, Понтекорво, Есперія (безкоштовно)','A domicilio: altro comune (da +10 €)':'Виїзд додому: інший населений пункт (від +10 €)','A domicilio (altro comune)':'Виїзд додому (інший населений пункт)','Zona vicina':'Близька зона','Monticelli, Pontecorvo, Esperia':'Монтічеллі, Понтекорво, Есперія','gratis':'безкоштовно','Più lontano':'Далі','altri comuni':'інші населені пункти','Svitlana viene da te con tutto il necessario, senza costi di trasferta.':'Світлана приїжджає до тебе з усім необхідним, без плати за дорогу.','La trasferta costa da 10 €. Il prezzo dipende dalla distanza e ti viene comunicato prima di confermare.':'Дорога коштує від 10 €. Ціна залежить від відстані, і її повідомлять до підтвердження.','A Monticelli, Pontecorvo ed Esperia non ci sono costi di trasferta. Negli altri comuni costa da 10 €: Svitlana ti dice il prezzo esatto prima di confermare.':'У Монтічеллі, Понтекорво і Есперії плати за дорогу немає. В інших населених пунктах вона від 10 €: Світлана назве точну ціну перед підтвердженням.','French +5 €':'Френч +5 €','Strass +2 €':'Стрази +2 €',
+'Ti aspetto a Monticelli o a casa tua':'Чекаю на тебе в Монтічеллі або в тебе вдома','Monticelli, Esperia (FR)':'Монтічеллі, Есперія (FR)','e dintorni, a domicilio':'і околиці, виїзд додому','Orari':'Графік','Lun-Sab 9:00-19:00':'Пн–Сб 9:00–19:00',
+'© 2026 MANISVIT, Svitlana Kaminska':'© 2026 MANISVIT, Світлана Камінська',
+'Unghie in 3D che cambiano colore':'Нігті в 3D, що змінюють колір','Meno':'Менше','Più':'Більше','Indirizzo a casa tua':'Адреса, куди приїхати','Nome':'Ім’я','Telefono':'Телефон','Studio':'Студія','Lingua':'Мова'
+};
+function ukOf(k){if(UK[k]!=null)return UK[k];let m;if(k.indexOf('Occhio di gatto ')===0&&UK[k.slice(16)]!=null)return 'Котяче око '+UK[k.slice(16)].toLowerCase();if(k.indexOf('Gatto ')===0&&UK[k.slice(6)]!=null)return 'Котяче око '+UK[k.slice(6)].toLowerCase();return null}
+const t=s=>LANG==='uk'&&ukOf(s)!=null?ukOf(s):s;
+const DNL={it:['dom','lun','mar','mer','gio','ven','sab'],uk:['нд','пн','вт','ср','чт','пт','сб']},MNL={it:['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'],uk:['січ','лют','бер','квіт','трав','черв','лип','серп','вер','жовт','лист','груд']};
+const dn=()=>DNL[LANG==='uk'?'uk':'it'],mn=()=>MNL[LANG==='uk'?'uk':'it'];
+const I18A=['aria-label','title','placeholder','alt'];
+function tnode(n){const p=n.parentElement;if(!p||p.closest('[data-nt],script,style,canvas'))return;if(n.__it===undefined)n.__it=n.nodeValue;const o=n.__it,k=o.trim();if(!k)return;const u=LANG==='uk'?ukOf(k):null,v=u!=null?o.replace(k,u):o;if(n.nodeValue!==v)n.nodeValue=v}
+function tattrs(e){if(e.closest('[data-nt]'))return;I18A.forEach(a=>{if(!e.hasAttribute(a))return;e.__ia=e.__ia||{};if(e.__ia[a]===undefined)e.__ia[a]=e.getAttribute(a);const o=e.__ia[a],u=LANG==='uk'?ukOf(o):null,v=u!=null?u:o;if(e.getAttribute(a)!==v)e.setAttribute(a,v)})}
+function twalk(r){if(r.nodeType===3){tnode(r);return}if(r.nodeType!==1)return;const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())tnode(n);tattrs(r);r.querySelectorAll('[aria-label],[title],[placeholder],[alt]').forEach(tattrs)}
+const PAL=[['Bordeaux','#6e1a28'],['Rosso vino','#a3162f'],['Beige','#d9c3a3'],['Nude','#c9a38f'],['Cappuccino','#a07856'],['Nero','#14100f'],['Crema','#efe3d0'],['Prugna','#4a1f33'],['Rosa antico','#b9777f'],['Champagne','#d8bf8a']];
+const WA='390000000000';
+let nailColor=PAL[0][1],picked=false;
+const setNail=(i)=>{nailColor=PAL[i][1];if(typeof N2!=='undefined')N2.forEach(v=>v.kick());document.documentElement.style.setProperty('--nail',nailColor)};
+
+/* header and band */
+const hdr=document.getElementById('top');
+addEventListener('scroll',()=>hdr.classList.toggle('solid',scrollY>30),{passive:true});
+const T1=['Manicure con gel','Ricostruzione','Occhio di gatto','French','Nail art'],T2=['A domicilio','Strass','Pulizia','Monticelli di Esperia','Dal 2003'];
+const tape=(w,n)=>Array.from({length:n||2}).map(()=>w.map(x=>'<span>'+x+'</span><i>&bull;</i>').join('')).join('');
+document.getElementById('tt1').innerHTML=tape(T1,8);document.getElementById('tt2').innerHTML=tape(T2,8);
+document.getElementById('tt4').innerHTML=tape(['Colori su misura','Occhio di gatto','Manicure con gel','Nail art','Monticelli di Esperia'],8);document.getElementById('tt3').innerHTML=tape(['Manicure','Gel','Occhio di gatto','Nail art'],10).replace(/&bull;/g,'&#10022;');
+const tapeSpeed=()=>document.querySelectorAll('.tt').forEach(t=>{const w=t.scrollWidth/2;if(w>0)t.style.animationDuration=(w/(t.closest('.mq')?45:60))+'s'});tapeSpeed();addEventListener('load',tapeSpeed);document.fonts&&document.fonts.ready.then(tapeSpeed);
+/* fit big words to the width */
+function fitW(el,frac){const sp=el.firstElementChild;if(!sp)return;el.style.fontSize='100px';const w=sp.getBoundingClientRect().width;if(w>0)el.style.fontSize=(100*el.clientWidth*frac/w)+'px'}
+const fitAll=()=>{fitW(document.getElementById('wm'),.97);fitW(document.getElementById('big'),.99)};
+fitAll();addEventListener('resize',fitAll);document.fonts&&document.fonts.ready.then(fitAll);addEventListener('load',fitAll);
+
+const cname={textContent:''};
+/* 3D: busto lucido e ventaglio di colori */
+const col=h=>new THREE.Color(h).convertSRGBToLinear();
+const FAN0=[['Crema','#efe3d0'],['Champagne','#d8bf8a'],['Beige','#d9c3a3'],['Nude','#c9a38f'],['Rosa antico','#b9777f'],['Cappuccino','#a07856'],['Rosso vino','#a3162f'],['Bordeaux','#6e1a28'],['Prugna','#4a1f33'],['Nero','#14100f']];
+function tipGeo(){const g=new THREE.SphereGeometry(1,64,48),p=g.attributes.position;
+for(let i=0;i<p.count;i++){let x=p.getX(i),y=p.getY(i),z=p.getZ(i);
+x=Math.sign(x)*Math.pow(Math.abs(x),.8);y=Math.sign(y)*Math.pow(Math.abs(y),.85)+1;
+x*=.5*(1-.14*Math.max(0,y-1));z*=.16;z-=.55*x*x;p.setXYZ(i,x,y,z)}
+g.computeVertexNormals();return g}
+
+/* mani */
+const hexRGB=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const HC=[...document.querySelectorAll('.hand canvas')];
+let hCol=null,hCat=false,hGoal=.5,hCur=.5,hGy=0,hGyC=0,hDirty=true;
+HC.forEach(c=>{const img=new Image(),mi=new Image();let n=0;
+const go=()=>{if(++n<2)return;c.width=img.naturalWidth;c.height=img.naturalHeight;const x=c.getContext('2d');x.drawImage(img,0,0);const base=x.getImageData(0,0,c.width,c.height);
+const t=document.createElement('canvas');t.width=c.width;t.height=c.height;const tx=t.getContext('2d');tx.drawImage(mi,0,0);const md=tx.getImageData(0,0,c.width,c.height).data;
+const idx=[];let sum=0,cnt=0;for(let i=0;i<md.length;i+=4)if(md[i]>8){idx.push(i);if(md[i]>230){sum+=(.3*base.data[i]+.59*base.data[i+1]+.11*base.data[i+2])/255;cnt++}}
+c._h={x,base,md,idx,ref:cnt?sum/cnt:.6,out:new ImageData(new Uint8ClampedArray(base.data),base.width,base.height)};hDirty=true};
+img.onload=mi.onload=go;img.src=c.dataset.src;mi.src=c.dataset.m});
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+function rgb2hsl(r,g,b){r/=255;g/=255;b/=255;const mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2;let h=0,sa=0;if(mx!==mn){const d=mx-mn;sa=l>.5?d/(2-mx-mn):d/(mx+mn);h=mx===r?(g-b)/d+(g<b?6:0):mx===g?(b-r)/d+2:(r-g)/d+4;h/=6}return[h,sa,l]}
+function hsl2rgb(h,sa,l){h=((h%1)+1)%1;const f=n=>{const k=(n+h*12)%12,a=sa*Math.min(l,1-l);return 255*(l-a*Math.max(-1,Math.min(k-3,9-k,1)))};return[f(0),f(8),f(4)]}
+let sLUT=null,sKey='';
+function sheenLUT(){if(sKey===hCol)return;sKey=hCol;const c=hexRGB(hCol),[h,sa,l]=rgb2hsl(c[0],c[1],c[2]);sLUT=[];for(let n=0;n<65;n++){const t=n/32-1;sLUT.push(hsl2rgb(h+.085*t,Math.min(1,sa*.9+.12),Math.min(.86,.5+l*.35+.12*(1-Math.abs(t)))))}}
+function paint(c){const h=c._h;if(!h)return;if(!hCol){h.x.putImageData(h.base,0,0);return}
+const d=h.out.data,b=h.base.data,md=h.md,col=hexRGB(hCol),ref=h.ref,cat=hCat,W=h.base.width;
+if(cat)sheenLUT();
+const cc=hCur,tw=cc*6;
+for(const i of h.idx){const m=md[i]/255,u=md[i+1]/255,v=md[i+2]/255;
+const lum=(.3*b[i]+.59*b[i+1]+.11*b[i+2])/255,k=Math.min(1.35,lum/ref),sp=cl((lum-.74)/.22)*.9;
+if(cat){
+ const px=i>>2,r1=(px*2654435761)>>>0,g1=((r1^(r1>>15))*2246822519>>>0)/4294967295;
+ const cu=cc+.55*hGyC*(v-.5)+.5*(v-.5)*(v-.5);
+ const dd=u-cu,e=dd/(dd<0?.1:.27),band=Math.exp(-e*e);
+ const e2=dd/.6,halo=Math.exp(-e2*e2);
+ const cu2=cu-.34,e3=(u-cu2)/.07,ref2=Math.exp(-e3*e3)*.28;
+ const edge=1-Math.pow(Math.abs(v-.5)*2,3)*.55;
+ const grain=1+(g1-.5)*.3*(band+halo*.4);
+ const glint=g1>.985?Math.pow(Math.max(0,Math.cos(tw+g1*90)),5)*(.3+band):0;
+ const li=Math.min(64,Math.max(0,Math.round((dd/.45+1)*32))),sc=sLUT[li];
+ const near=Math.exp(-(dd/.38)*(dd/.38)),body=(.24+.5*Math.min(1.2,k)*edge)*(.8+.75*near);
+ for(let j=0;j<3;j++){let q=col[j]*body*(1+halo*.3);
+  q=q*(1-band*.95)+sc[j]*grain*1.15*band*.95;
+  q=q*(1-ref2)+sc[j]*ref2;
+  q=q+(255-q)*Math.min(1,glint*.9);
+  q=q+(255-q)*sp;
+  d[i+j]=b[i+j]*(1-m)+cl(q,0,255)*m}
+}else{
+ const e=(u-cc)/.2,gl=Math.exp(-e*e)*.22;
+ for(let j=0;j<3;j++){let q=col[j]*Math.min(1.35,k)*Math.min(1.2,k+(1-Math.min(1.2,k)));q=col[j]*Math.min(1.35,k);
+  q=q*(1-gl)+Math.min(255,(col[j]*.45+255*.62)*1.12)*gl;q=q+(255-q)*sp;
+  d[i+j]=b[i+j]*(1-m)+cl(q,0,255)*m}}}
+h.x.putImageData(h.out,0,0)}
+function tickH(){hCur+=(hGoal-hCur)*.14;hGyC+=(hGy-hGyC)*.14;if(Math.abs(hGoal-hCur)>.002||Math.abs(hGy-hGyC)>.002||hDirty){hDirty=false;HC.forEach(paint)}requestAnimationFrame(tickH)}
+requestAnimationFrame(tickH);
+let lastMove=0;
+addEventListener('pointermove',e=>{lastMove=performance.now();hGoal=.5-.38*(e.clientX/innerWidth*2-1)*(hCat?1:.8);hGy=(e.clientY/innerHeight*2-1)});
+setInterval(()=>{if(performance.now()-lastMove>2500&&hCol){hGoal=.5+.3*Math.sin(performance.now()/1700)}},60);
+addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')dispatchEvent(new PointerEvent('pointermove',{clientX:e.clientX,clientY:e.clientY}))},{passive:true});
+window.setHands=(hex,cat)=>{hCol=hex||null;hCat=!!cat;hDirty=true};
+window.recolorHands=hex=>setHands(hex,false);
+const CAT=[['Rosso rubino','#b3122f'],['Bordeaux','#7a1030'],['Rosa','#d2457f'],['Viola','#6a2f9a'],['Blu notte','#16296b'],['Smeraldo','#0f7a53'],['Oro','#c19a36'],['Bronzo','#a8643a'],['Argento','#9aa0ad'],['Nero','#1c1519']];
+const swS=document.getElementById('swS'),swC=document.getElementById('swC');
+function pressSw(bt){[...swS.querySelectorAll('button'),...swC.querySelectorAll('button')].forEach(x=>x.setAttribute('aria-pressed',x===bt?'true':'false'))}
+function mk(box,c,cat,label){const bt=document.createElement('button');bt.type='button';bt.style.setProperty('--c',c[1]);bt.title=label+c[0];bt.setAttribute('aria-label',label+c[0]);bt.setAttribute('aria-pressed','false');
+bt.onclick=()=>{pressSw(bt);setHands(c[1],cat);cname.textContent=(cat?'Gatto ':'')+c[0];if(!cat){const j=PAL.findIndex(p=>p[0]===c[0]);if(j>=0)setNail(j)}};box.appendChild(bt)}
+FAN0.forEach(c=>mk(swS,c,false,''));CAT.forEach(c=>mk(swC,c,true,'Occhio di gatto '));
+try{
+const stage=document.getElementById('stage'),cv=document.getElementById('nails');
+const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,premultipliedAlpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;
+const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(32,1,.1,60);camera.position.set(0,0,11);
+const ec=document.createElement('canvas');ec.width=1024;ec.height=512;const g=ec.getContext('2d');
+const gr=g.createLinearGradient(0,0,0,512);gr.addColorStop(0,'#ffffff');gr.addColorStop(.38,'#9a7a6a');gr.addColorStop(.62,'#2a1216');gr.addColorStop(1,'#080405');g.fillStyle=gr;g.fillRect(0,0,1024,512);
+g.fillStyle='#fff';g.fillRect(140,110,190,210);g.fillRect(610,80,280,60);g.fillStyle='#e8b9a0';g.fillRect(820,190,120,170);
+const et=new THREE.CanvasTexture(ec);et.mapping=THREE.EquirectangularReflectionMapping;et.encoding=THREE.sRGBEncoding;
+scene.environment=new THREE.PMREMGenerator(renderer).fromEquirectangular(et).texture;
+scene.add(new THREE.AmbientLight(0xffffff,.35));
+const key=new THREE.DirectionalLight(0xffffff,1.5);key.position.set(3,5,6);scene.add(key);
+const rim=new THREE.PointLight(0xb3203f,2,30);rim.position.set(-5,-2,4);scene.add(rim);
+/* busto */
+const ld=new THREE.TextureLoader();let ready=0;
+const done=()=>{if(++ready>=2){const im=document.querySelector('.mom');if(im)im.style.display='none';draw()}};
+const NF=31,tC=ld.load('mom-base.png',done),tE=ld.load('mom-eyes4.png',done);
+[tC,tE].forEach(t=>{t.minFilter=THREE.LinearFilter;t.generateMipmaps=false});
+const U={tC:{value:tC},tE:{value:tE},uW:{value:[1].concat(new Array(30).fill(0))}};
+const momMat=new THREE.ShaderMaterial({transparent:true,premultipliedAlpha:true,uniforms:U,
+vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+fragmentShader:`varying vec2 vUv;uniform sampler2D tC,tE;uniform float uW[31];
+void main(){vec2 px=vec2(vUv.x,1.-vUv.y)*1024.;vec4 b=texture2D(tC,vUv);vec3 c=b.rgb;
+vec2 p=px-vec2(326.,228.);
+if(p.x>0.&&p.y>0.&&p.x<376.&&p.y<184.){
+float e=14.;float m=min(min(p.x,376.-p.x),min(p.y,184.-p.y))/e;m=clamp(m,0.,1.);m=m*m*(3.-2.*m);
+vec3 q=vec3(0.);
+for(int i=0;i<31;i++){if(uW[i]>.002){float fi=float(i);float cx=mod(fi,4.),ry=floor(fi/4.);q+=uW[i]*texture2D(tE,vec2((p.x+cx*376.)/1504.,1.-(p.y+ry*184.)/1472.)).rgb;}}
+c=mix(c,q,m);}
+gl_FragColor=vec4(c*b.a,b.a);}`});
+const mom=new THREE.Mesh(new THREE.PlaneGeometry(1,1),momMat);scene.add(mom);
+let wc=null,cur=-1,gx=0,gy=0,lastMove=-1e9,lastT=performance.now();
+/* ventaglio */
+const FAN=[],geo=tipGeo(),tips=[],P=new THREE.Vector3(3.7,-2.65,.7);
+FAN.forEach((f,i)=>{const m=new THREE.MeshPhysicalMaterial({color:col(f[1]),roughness:.1,metalness:0,clearcoat:1,clearcoatRoughness:.04,envMapIntensity:1.5});
+const mesh=new THREE.Mesh(geo,m);scene.add(mesh);tips.push({mesh,phi:(6+i*8.6)*Math.PI/180,lift:0,i})});
+const hub=new THREE.Mesh(new THREE.SphereGeometry(.2,32,24),new THREE.MeshPhysicalMaterial({color:col('#d8bf8a'),metalness:.9,roughness:.2,clearcoat:1}));hub.position.set(P.x,P.y,1.1);hub.visible=false;
+let sel=-1,hov=-1,k=1,ks=1;
+const ptr={x:0,y:0};
+addEventListener('pointermove',e=>{lastMove=performance.now();const r=stage.getBoundingClientRect();ptr.x=Math.max(-1,Math.min(1,((e.clientX-r.left)/r.width-.5)*2));ptr.y=Math.max(-1,Math.min(1,((e.clientY-r.top)/r.height-.5)*2));},{passive:true});
+const rc=new THREE.Raycaster(),v2=new THREE.Vector2();
+function hit(e){const r=cv.getBoundingClientRect();v2.set(((e.clientX-r.left)/r.width)*2-1,-((e.clientY-r.top)/r.height)*2+1);rc.setFromCamera(v2,camera);const h=rc.intersectObjects(tips.map(t=>t.mesh));return h.length?tips.findIndex(t=>t.mesh===h[0].object):-1}
+stage.addEventListener('pointermove',e=>{hov=hit(e);stage.style.cursor=hov>=0?'pointer':''});
+stage.addEventListener('click',e=>{const i=hit(e);if(i<0)return;sel=sel===i?-1:i;cname.textContent=sel>=0?FAN[sel][0]:'Scegli un colore';if(sel>=0)setNail(Math.max(0,PAL.findIndex(p=>p[0]===FAN[sel][0])));(()=>{const cs=document.getElementById('cats');if(cs)cs.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));setHands(sel>=0?FAN[sel][1]:null,false)})()});
+function fit(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();
+k=Math.min(1,camera.aspect*3.15*.9/4.9);ks=Math.min(1,camera.aspect*.85)*(camera.aspect<1?.62:.78);P.y=camera.aspect<1?-1.5:-2.65;const bs=Math.min(1,camera.aspect*1.4);
+mom.scale.set(5.2*bs,5.2*bs,1);mom.position.set(0,-.5,0);hub.position.x=P.x*k;hub.position.y=P.y;hub.scale.setScalar(ks);
+const bpx=5.2*bs*h/(2*11*Math.tan(16*Math.PI/180))*.927;stage.style.setProperty('--bw',bpx+'px');stage.style.setProperty('--bb',(h/2+(camera.aspect<1?-camera.position.y:0)+(.5+2.6*bs)*h/(2*11*Math.tan(16*Math.PI/180))-6)+'px');draw()}
+new ResizeObserver(fit).observe(stage);
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,t0=performance.now();
+function draw(){const t=reduce?0:(performance.now()-t0)/1000;
+
+const idle=(performance.now()-lastMove)>2200;let tx,ty;if(idle){const q=Math.floor(t/1.7),h1=Math.sin(q*12.9898)*43758.5453,h2=Math.sin(q*78.233)*12345.6789;tx=((h1-Math.floor(h1))*2-1)*1.05;ty=((h2-Math.floor(h2))*2-1)*.9-.1}else{tx=Math.max(-1,Math.min(1,ptr.x*1.3));ty=Math.max(-1,Math.min(1,ptr.y*1.3))}
+const nw=performance.now(),dtt=Math.min(.1,(nw-lastT)/1000);lastT=nw;const kk=1-Math.exp(-dtt*7);gx+=(tx-gx)*kk;gy+=(ty-gy)*kk;
+const AN=[[0,0],[-1,0.1],[0.93,0.28],[0,-1],[0,1],[-0.94,-0.67],[-1,0],[0.6,-0.5],[-0.8,0.9],[0.9,0.9],[-0.83,0.19],[0.6,0.19],[0.77,0.29],[-0.22,-0.52],[-0.78,-0.37],[0,0.8],[-0.75,0.7],[0.73,0.7],[-0.86,0.7],[0.8,0.7],[-0.75,-0.37],[-0.3,0.67],[-0.78,0.76],[0.7,0.76],[-0.83,0.57],[1,0.9],[-0.78,-0.33],[-0.67,0.7],[0.43,0.8],[-0.83,0.67],[0.83,0.7]];if(cur<0)cur=0;let bi=cur,bd=Math.hypot(gx-AN[cur][0],gy-AN[cur][1]);AN.forEach((a,i)=>{const d=Math.hypot(gx-a[0],gy-a[1]);if(d<bd-.12){bd=d;bi=i}});cur=bi;
+if(!wc)wc=AN.map((a,i)=>i?0:1);const kw=1-Math.exp(-dtt*11);for(let i=0;i<wc.length;i++)wc[i]+=((i===cur?1:0)-wc[i])*kw;U.uW.value=wc.slice();
+tips.forEach(o=>{const tg=o.i===sel?.6:o.i===hov?.22:0;o.lift+=(tg-o.lift)*.14;const ph=o.phi+Math.sin(t*.8+o.i*.45)*.012;
+o.mesh.scale.setScalar(ks*(o.i===sel?1.06:1));o.mesh.rotation.set(-.22,0,ph);
+o.mesh.position.set(P.x*k-Math.sin(ph)*o.lift*ks,P.y+Math.cos(ph)*o.lift*ks,P.z+o.i*.05)});
+renderer.render(scene,camera)}
+let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(stage);
+(function loop(){requestAnimationFrame(loop);if(vis&&!reduce)draw()})();
+fit();
+}catch(err){document.getElementById('nails').style.display='none'}
+
+
+/* galleria: post e reel di Instagram incorporati */
+const IGPOST=['DhEDjqbDe97','De4bLCNNwkQ','DfP9LiODUFP','DcIfZWoDXOV','DdTbImXjbj3'];
+const IGREEL=['DhFt5witT7J','DeaMRUot7ZJ','DdV-1EUtWPf'];
+const gg=document.getElementById('gg');
+function showG(k){const ids=k==='reel'?IGREEL:IGPOST;gg.className='gg '+k;
+gg.innerHTML=ids.map(id=>'<a class="gc" href="https://www.instagram.com/'+(k==='reel'?'reel':'p')+'/'+id+'/" target="_blank" rel="noopener"><span class="gi"><img src="ig/'+id+'.jpg" alt="Instagram @manisvit" loading="lazy" width="640" height="800">'+(k==='reel'?'<i class="pl" aria-hidden="true"></i>':'')+'</span><span class="gl">Apri su Instagram</span></a>').join('');
+document.querySelectorAll('.gt button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));gg.scrollLeft=0}
+document.querySelectorAll('.gt button').forEach(b=>b.onclick=()=>showG(b.dataset.k));showG('post');
+
+/* price list */
+const LIST={Mani:[
+['Pulizia','senza smalto','15 \u20ac','Cura delle unghie senza colore: cuticole, forma e levigatura.'],
+['Manicure con gel','2-2,5 ore','20 \u20ac','Pulizia, forma, base, colore in gel e top lucido. Tinta unita, occhio di gatto e altri effetti.'],
+['Ricostruzione','tempo più lungo','su richiesta','Allungo l\u2019unghia con il gel. Scegli forma e lunghezza qui sotto.']],
+Extra:[
+['French','','+5 \u20ac','La punta dell\u2019unghia disegnata a mano, bianca o colorata.'],
+['Nail art','per unghia','1 \u20ac','Un disegno o un decoro dipinto su una singola unghia.'],
+['Strass','a manicure','+2 \u20ac','Piccoli cristalli applicati sulle unghie.']]};
+const SH=[['Rotonda',[1,1,1,.34,2]],['Ovale',[.05,.86,.2,.52,2]],['Quadrata',[1,1,1,.05,8]],['Squoval',[1,1,1,.22,3.2]],['Quadrata arrotondata',[1,1,1,.13,5]],['Mandorla',[0,.18,.08,.26,2]],['Mandorla russa',[0,.09,.3,.16,1.8]],['Ballerina',[.3,.55,.95,.05,9]],['Stiletto',[0,.03,.42,.1,2]],['Punta di freccia',[.12,.06,.2,.1,1.7]],['Picco',[.3,.05,.9,.06,1.4]],['Edge',[.3,.34,.9,.05,1.25]],['Svasata',[.45,1.32,.8,.04,8]],['Pipe',[.05,.8,.1,.2,3]]];
+const LEN=[['S',20,'S: il bordo libero arriva appena oltre la punta del dito. Comoda tutti i giorni.'],['M',125,'M: un equilibrio tra eleganza e praticità.'],['L',230,'L: più scenica, richiede un po\u2019 di abitudine.'],['XL',335,'XL: lunga, la forma si vede bene.'],['XXL',440,'XXL: molto lunga, serve attenzione ogni giorno.'],['XXXL',545,'XXXL: la massima lunghezza, effetto scenografico.']];
+let lenI=1,shapeI=0;const YF=420/379;
+function rowsHTML(a){return a.map(r=>'<div class="row"><div><b>'+r[0]+'</b>'+(r[1]?'<small>'+r[1]+'</small>':'')+(r[3]?'<p class="rd">'+r[3]+'</p>':'')+'</div><span class="dots"></span><span class="pr">'+r[2]+'</span></div>').join('')}
+document.getElementById('rMani').innerHTML=rowsHTML(LIST.Mani);document.getElementById('rExtra').innerHTML=rowsHTML(LIST.Extra);
+function hwFn(Ln,P,yF){const h0=.36,yB=.3;if(yF===undefined)yF=Ln*.55;const E=Math.max(.02,Ln-yF),k=Math.min(1,Math.pow(E/.8,.8)),c=Math.min(P[3],E+.02),yt=P[0]>=1?Ln+1:yB+P[0]*(Ln-yB);return y=>{let h=h0;if(y>yt){const v=Math.min(1,(y-yt)/Math.max(1e-4,Ln-yt));h=h0*(1-(1-P[1])*k*(P[2]*v+(1-P[2])*(1-Math.cos(v*Math.PI/2))))}const u=(y-(Ln-c))/c;if(u>0)h*=Math.pow(Math.max(0,1-Math.pow(Math.min(1,u),P[4])),1/P[4]);if(y<.27)h*=Math.sqrt(Math.max(0,1-Math.pow(1-y/.27,2)));return Math.max(h,1e-4)}}
+function shapeIcon(P){const Ln=1.3,f=hwFn(Ln,P,Ln-1),L=[],R=[];for(let k=0;k<=40;k++){const y=k/40*Ln,w=f(y),Y=(48-y/Ln*44).toFixed(1);L.push((15-w/.36*12).toFixed(1)+','+Y);R.unshift((15+w/.36*12).toFixed(1)+','+Y)}return '<svg viewBox="0 0 30 52" width="26" height="44" aria-hidden="true"><polygon points="'+L.concat(R).join(' ')+'" fill="currentColor"/></svg>'}
+function syncUI(){if(typeof N2!=='undefined')N2.forEach(v=>v.kick());document.querySelectorAll('.shs button').forEach((b,j)=>b.setAttribute('aria-pressed',j%SH.length===shapeI));document.querySelectorAll('.lns button').forEach((b,j)=>b.setAttribute('aria-pressed',j%LEN.length===lenI));const lt=document.getElementById('lenTxt');if(lt)lt.innerHTML='<b>'+LEN[lenI][0]+'</b><span>'+t(LEN[lenI][2])+'</span><em>'+t('Prezzo su richiesta, in base alla lunghezza.')+'</em>'}
+function mkShapeBtns(box){SH.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.className='shb';b.innerHTML=shapeIcon(s[1])+'<span>'+s[0]+'</span>';b.setAttribute('aria-pressed',i===shapeI);b.onclick=()=>{shapeI=i;syncUI();upd()};box.appendChild(b)})}
+function mkLenBtns(box){LEN.forEach((l,i)=>{const b=document.createElement('button');b.type='button';b.className='opt';b.textContent=l[0];b.setAttribute('aria-pressed',i===lenI);b.onclick=()=>{lenI=i;syncUI();upd()};box.appendChild(b)})}
+const N2=[];
+const FIM=new Image(),SPE=new Image();let imgN=0;const imgOk=()=>{if(++imgN===2)N2.forEach(v=>v.kick())};FIM.onload=SPE.onload=imgOk;FIM.src='finger.png';SPE.src='spec.png';
+function nailViewer(box,getExt){const cv=document.createElement('canvas');cv.className='n3c';box.appendChild(cv);const ctx=cv.getContext('2d');
+const K=379,CX=411.5,Y0=85,cur={e:LEN[lenI][1],P:SH[shapeI][1].slice()};let lastCol=null,run=0,sz=0,drawn=false;
+function draw(){const w=box.clientWidth;if(!w||imgN<2){drawn=false;return}drawn=true;const d=Math.min(devicePixelRatio||1,2),px=Math.round(w*d);if(cv.width!==px){cv.width=px;cv.height=Math.round(px*1100/840)}
+ctx.setTransform(px/840,0,0,px/840,0,0);ctx.clearRect(0,0,840,1100);ctx.drawImage(FIM,0,0);
+const Ln=420+cur.e,f=hwFn(Ln/K,cur.P,YF),N=96,L=[],R=[];
+for(let k=0;k<=N;k++){const t=k/N,y=Ln*(.5-.5*Math.cos(t*Math.PI)),h=K*f(y/K);L.push([CX-h,Y0+y]);R.unshift([CX+h,Y0+y])}
+const path=new Path2D();L.concat(R).forEach((p,i)=>i?path.lineTo(p[0],p[1]):path.moveTo(p[0],p[1]));path.closePath();
+ctx.save();ctx.shadowColor='rgba(40,10,20,.4)';ctx.shadowBlur=16;ctx.shadowOffsetY=7;ctx.fillStyle=nailColor;ctx.fill(path);ctx.restore();
+ctx.save();ctx.clip(path);
+let g=ctx.createLinearGradient(CX-137,0,CX+137,0);g.addColorStop(0,'rgba(0,0,0,.30)');g.addColorStop(.2,'rgba(0,0,0,0)');g.addColorStop(.8,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.34)');ctx.fillStyle=g;ctx.fillRect(0,0,840,1100);
+g=ctx.createLinearGradient(0,Y0,0,Y0+80);g.addColorStop(0,'rgba(0,0,0,.22)');g.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=g;ctx.fillRect(0,Y0,840,80);
+g=ctx.createLinearGradient(0,Y0+Ln-170,0,Y0+Ln);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(1,'rgba(255,255,255,.12)');ctx.fillStyle=g;ctx.fillRect(0,Y0+Ln-170,840,170);
+ctx.drawImage(SPE,0,0,274,560,CX-137,Y0,274,Ln*.853);
+ctx.lineWidth=3;ctx.strokeStyle='rgba(255,255,255,.2)';ctx.stroke(path);ctx.restore();
+
+if(box.id==='n3a'){ctx.save();ctx.font='600 22px Manrope,sans-serif';ctx.textAlign='right';ctx.textBaseline='middle';const lt=document.documentElement.classList.contains('x')||box.closest('.sum');
+LEN.forEach((l,i)=>{const y=Y0+420+l[1],on=i===lenI,a=on?.95:.4;ctx.strokeStyle=lt?'rgba(14,12,13,'+a*.8+')':'rgba(255,255,255,'+a+')';ctx.fillStyle=ctx.strokeStyle;ctx.lineWidth=on?3:2;ctx.beginPath();ctx.moveTo(CX-215,y);ctx.lineTo(CX-185,y);ctx.stroke();ctx.fillText(l[0],CX-225,y)});ctx.restore()}}
+function step(){let ch=false;const te=getExt(),tp=SH[shapeI][1];const dl=te-cur.e;if(Math.abs(dl)>.4){cur.e+=dl*.2;ch=true}else if(dl){cur.e=te;ch=true}
+for(let k=0;k<tp.length;k++){const d=tp[k]-cur.P[k];if(Math.abs(d)>.002){cur.P[k]+=d*.2;ch=true}else if(d){cur.P[k]=tp[k];ch=true}}
+if(nailColor!==lastCol){lastCol=nailColor;ch=true}
+if(ch||!drawn||sz!==box.clientWidth){sz=box.clientWidth;draw()}
+if(ch)requestAnimationFrame(step);else run=0}
+const kick=()=>{if(!run){run=1;requestAnimationFrame(step)}};
+new ResizeObserver(()=>{sz=0;kick()}).observe(box);
+const V={kick};N2.push(V);kick();return V}
+mkShapeBtns(document.getElementById('lShape'));mkLenBtns(document.getElementById('lLen'));syncUI();
+(function(){const b=document.getElementById('lsw');PAL.forEach((c,i)=>{const x=document.createElement('button');x.type='button';x.style.setProperty('--c',c[1]);x.title=c[0];x.setAttribute('aria-label',c[0]);x.setAttribute('aria-pressed',i===0);x.onclick=()=>{setNail(i);[...b.children].forEach((y,j)=>y.setAttribute('aria-pressed',j===i))};b.appendChild(x)})})();
+nailViewer(document.getElementById('n3a'),()=>LEN[lenI][1]);
+nailViewer(document.getElementById('n3b'),()=>st.s===2?LEN[lenI][1]:LEN[0][1]);
+
+/* booking */
+const SV=[['Pulizia',15,0],['Manicure con gel',20,0],['Ricostruzione',0,2]];
+const EX={fr:0,st:0,na:0};
+const DN=['dom','lun','mar','mer','gio','ven','sab'],MN=['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'];
+const TM=['9:00','10:30','12:00','14:30','16:00','17:30','19:00'];
+const st={s:null,c:null,d:null,t:null,p:null};
+const $=id=>document.getElementById(id);
+function pick(box,btn,fn){[...box.children].forEach(x=>x.setAttribute('aria-pressed',x===btn));fn()}
+SV.forEach((v,i)=>{const b=document.createElement('button');b.className='opt';b.innerHTML=v[0]+'<small>'+(v[2]===2?'su richiesta':v[1]+' \u20ac')+'</small>';b.setAttribute('aria-pressed',false);b.onclick=()=>pick($('bService'),b,()=>{st.s=i;$('lenBlk').hidden=i!==2;upd()});$('bService').appendChild(b)});
+PAL.forEach((c,i)=>{const b=document.createElement('button');b.innerHTML='<i style="--c:'+c[1]+'"></i>'+c[0];b.setAttribute('aria-pressed',false);b.onclick=()=>pick($('bColor'),b,()=>{st.c=i;setNail(i);upd()});$('bColor').appendChild(b)});
+const days=[];for(let n=1;days.length<14;n++){const d=new Date();d.setDate(d.getDate()+n);if(d.getDay()!==0)days.push(d)}
+const hash=str=>{let h=0;for(const ch of str)h=(h*31+ch.charCodeAt(0))|0;return Math.abs(h)};
+const dkey=d=>d.getFullYear()+'-'+d.getMonth()+'-'+d.getDate();
+const dayHTML=d=>'<small>'+dn()[d.getDay()]+'</small><b>'+d.getDate()+'</b><small>'+mn()[d.getMonth()]+'</small>';
+days.forEach((d,i)=>{const b=document.createElement('button');b.className='day';b.innerHTML=dayHTML(d);b.setAttribute('aria-pressed',false);b.onclick=()=>pick($('bDays'),b,()=>{st.d=i;st.t=null;drawTimes();upd()});$('bDays').appendChild(b)});
+function drawTimes(){const box=$('bTimes');box.innerHTML='';TM.forEach(t=>{const b=document.createElement('button');b.className='opt';b.textContent=t;const busy=st.d!==null&&hash(dkey(days[st.d])+t)%4===0;b.disabled=st.d===null||busy;b.setAttribute('aria-pressed',false);b.onclick=()=>pick(box,b,()=>{st.t=t;upd()});box.appendChild(b)})}
+drawTimes();
+mkShapeBtns($('bShape'));mkLenBtns($('bLen'));
+[['fr','French +5 \u20ac'],['st','Strass +2 \u20ac']].forEach(e=>{const b=document.createElement('button');b.className='opt';b.textContent=e[1];b.setAttribute('aria-pressed',false);b.onclick=()=>{EX[e[0]]=EX[e[0]]?0:1;b.setAttribute('aria-pressed',!!EX[e[0]]);upd()};$('bEx').appendChild(b)});
+$('naM').onclick=()=>{EX.na=Math.max(0,EX.na-1);$('naN').textContent=EX.na;upd()};$('naP').onclick=()=>{EX.na=Math.min(10,EX.na+1);$('naN').textContent=EX.na;upd()};
+['Nello studio a Monticelli','A domicilio: Monticelli, Pontecorvo, Esperia (gratis)','A domicilio: altro comune (da +10 \u20ac)'].forEach((l,i)=>{const b=document.createElement('button');b.className='opt';b.textContent=l;b.setAttribute('aria-pressed',false);b.onclick=()=>pick($('bPlace'),b,()=>{st.p=i;$('addrRow').hidden=i===0;upd()});$('bPlace').appendChild(b)});
+['addr','nm','ph'].forEach(id=>$(id).addEventListener('input',upd));
+function upd(){N2.forEach(v=>v.kick());
+const sv=st.s!==null?SV[st.s]:null,when=st.d!==null?dn()[days[st.d].getDay()]+' '+days[st.d].getDate()+' '+mn()[days[st.d].getMonth()]+(st.t?', '+st.t:''):null;
+$('sS').textContent=sv?t(sv[0])+(st.s===2?' ('+LEN[lenI][0]+')':''):t('da scegliere');$('sF').textContent=t(SH[shapeI][0]);$('sC').textContent=st.c!==null?t(PAL[st.c][0]):t('da scegliere');$('sD').textContent=when||t('da scegliere');
+$('sP').textContent=st.p===null?t('da scegliere'):st.p===2?t('A domicilio (altro comune)'):st.p?t('A domicilio'):t('Studio');
+const ex=(EX.fr?5:0)+(EX.st?2:0)+EX.na+(st.p===2?10:0),onReq=sv&&sv[2]===2,tot=(sv?sv[1]:0)+ex;$('sT').textContent=onReq?(LANG==='uk'?'буде визначено':'da definire'):(st.p===2?(LANG==='uk'?'від ':'da '):'')+tot+' \u20ac';
+const ok=sv&&st.c!==null&&st.d!==null&&st.t&&st.p!==null&&$('nm').value.trim()&&$('ph').value.trim()&&(st.p===0||$('addr').value.trim());
+const a=$('send');a.setAttribute('aria-disabled',!ok);
+if(ok){const uk=LANG==='uk',exl=[EX.fr?(uk?'френч':'French'):'',EX.st?(uk?'стрази':'strass'):'',EX.na?(uk?'нейл-арт на '+EX.na+' нігтях':'nail art su '+EX.na+' unghie'):''].filter(Boolean).join(', ');const msg=uk?('Вітаю, Світлано, хочу записатися: '+t(sv[0])+(st.s===2?' (довжина '+LEN[lenI][0]+')':'')+(exl?' з '+exl:'')+', форма '+t(SH[shapeI][0]).toLowerCase()+', колір '+t(PAL[st.c][0]).toLowerCase()+', '+when+', '+(st.p?'виїзд додому ('+$('addr').value.trim()+')':'у студії')+'. Мене звати '+$('nm').value.trim()+', телефон '+$('ph').value.trim()+'.'):'Ciao Svitlana, vorrei prenotare: '+sv[0]+(st.s===2?' (lunghezza '+LEN[lenI][0]+')':'')+(exl?' con '+exl:'')+', forma '+SH[shapeI][0].toLowerCase()+', colore '+PAL[st.c][0]+', '+when+', '+(st.p?'a domicilio ('+$('addr').value.trim()+')':'nello studio')+'. Mi chiamo '+$('nm').value.trim()+', telefono '+$('ph').value.trim()+'.';a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}else a.href='#prenota'}
+upd();
+function setLang(l){LANG=l;try{localStorage.setItem('ms_lang',l)}catch(e){}document.documentElement.lang=l==='uk'?'uk':'it';document.title=l==='uk'?'MANISVIT манікюр':'MANISVIT manicure';
+document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+twalk(document.body);syncUI();[...$('bDays').children].forEach((b,i)=>b.innerHTML=dayHTML(days[i]));upd();if(typeof tapeSpeed==='function')tapeSpeed()}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(twalk))).observe(document.body,{childList:true,subtree:true});
+if(LANG==='uk')setLang('uk');
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('[data-r]').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('pre','reveal');io.observe(el)}});
+</script>
+</body>
+</html>
